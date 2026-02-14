@@ -8,7 +8,7 @@ Essa página conterá algumas informações de status do meu menu (tipo se ele e
 
 ## Is tested?
 
-- No
++ Yes
 
 ## All is runnin?
 
