@@ -12,7 +12,7 @@ Essa página conterá algumas informações de status do meu menu (tipo se ele e
 
 ## All is runnin?
 
-- It's not tested
++ Yes, but the internal fling is bugged (try to use IY fling)
 
 ## Whats code?
 Is
